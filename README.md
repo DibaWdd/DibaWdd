@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Diba 👋
 
-<!--
-**DibaWdd/DibaWdd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at TU Darmstadt with a strong interest in IT support, networking, system administration, and software development.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 Studying Computer Science at TU Darmstadt
+* 💻 Interested in IT Support, Helpdesk, Networking, and System Administration
+* 🔧 Experienced in troubleshooting digital systems and supporting users
+* 🌱 Currently learning Git, GitHub, Java, and Python
+* 📍 Based in Darmstadt, Germany
+* 🔎 Looking for a Working Student position in IT Support
+
+## Technical Skills
+
+* **Programming:** Java, Python, SQL, HTML, CSS
+* **Operating Systems:** Windows 10/11
+* **IT Support:** First-level troubleshooting, user support, technical documentation
+* **Networking:** TCP/IP, OSI model, LAN/WLAN fundamentals, basic VPN knowledge
+* **Tools:** Microsoft 365, VS Code, IntelliJ IDEA
+* **Currently learning:** Git and GitHub workflows
+
+## Current Courses
+
+* CS50P: Introduction to Programming with Python — Harvard University
+* Java Programming MOOC — University of Helsinki
+
+## Languages
+
+* Persian — Native
+* German — C1
+* English — C1
+
+## Contact
+
+* LinkedIn: https://linkedin.com/in/diba-daneshvarhaghighi-95398b408
+
